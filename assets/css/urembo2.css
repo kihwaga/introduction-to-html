@@ -1,0 +1,31 @@
+.fruits{
+
+    background-color: orange;
+    border: 2px solid black;
+    padding: 25px;
+    margin: 15px;
+    text-align: center;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.car{
+    background-color: aquamarine;
+    margin: 15px;
+    padding: 25px;
+    border:2px solid rgba(212, 21, 21, 0.884);
+    text-align: center;;
+    
+
+}
+#comp{
+    background-color: blue;
+    margin: 15px;
+    padding: 25px;
+    border: 2px solid brown;
+    text-align: center;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
